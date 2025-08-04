@@ -46,51 +46,69 @@ export interface NavGroup {
 export const sidebarItems: NavGroup[] = [
   {
     id: 1,
-    label: "Dashboards",
+    label: "Overview",
     items: [
       {
-        title: "Default",
+        title: "Dashboard",
         url: "/dashboard/default",
         icon: LayoutDashboard,
-      },
-      {
-        title: "CRM",
-        url: "/dashboard/crm",
-        icon: ChartBar,
-      },
-      {
-        title: "Finance",
-        url: "/dashboard/finance",
-        icon: Banknote,
-      },
-      {
-        title: "Analytics",
-        url: "/dashboard/analytics",
-        icon: Gauge,
-        comingSoon: true,
-      },
-      {
-        title: "E-commerce",
-        url: "/dashboard/e-commerce",
-        icon: ShoppingBag,
-        comingSoon: true,
-      },
-      {
-        title: "Academy",
-        url: "/dashboard/academy",
-        icon: GraduationCap,
-        comingSoon: true,
-      },
-      {
-        title: "Logistics",
-        url: "/dashboard/logistics",
-        icon: Forklift,
-        comingSoon: true,
       },
     ],
   },
   {
     id: 2,
+    label: "Journal",
+    items: [
+      {
+        title: "Journal Entry",
+        url: "/journal/entry",
+        icon: ChartBar,
+      },
+      {
+        title: "Chart of Accounts",
+        url: "/journal/chart-of-accounts",
+        icon: Banknote,
+      },
+      {
+        title: "Account Types",
+        url: "/journal/account-types",
+        icon: Gauge,
+      },
+    ],
+  },
+  {
+    id: 3,
+    label: "Reports",
+    items: [
+      {
+        title: "Profit & Loss Statement",
+        url: "/reports/profit-loss",
+        icon: ChartBar,
+      },
+      {
+        title: "Balance Sheet",
+        url: "/reports/balance-sheet",
+        icon: Banknote,
+      },
+      {
+        title: "Cash Flow Statement",
+        url: "/reports/cash-flow",
+        icon: Gauge,
+      },
+      {
+        title: "Trial Balance",
+        url: "/reports/trial-balance",
+        icon: GraduationCap,
+      },
+      {
+        title: "General Ledger",
+        url: "/reports/general-ledger",
+        icon: Forklift,
+      },
+    ],
+  },
+  {
+    id: 4,
     label: "Pages",
     items: [
       {
